@@ -20,11 +20,9 @@ Make sure you have the following installed on your system:
 - **npm**: `9.0.0` or higher (or **yarn**: `1.22.0+`)
 - **Git**: Latest version
 
-<div align="center">
-	<img src="public/screenshoot1.png" alt="App Screenshot 1" width="300"/>
-	<img src="public/screenshoot2.png" alt="App Screenshot 2" width="300"/>
-	<img src="public/screenshoot3.png" alt="App Screenshot 3" width="300"/>
-</div>
+![Feature 1 - All](./public/screenshoot1.png)
+![Feature 2 - Active](./public/screenshoot2.png)
+![Feature 3 - Search](./public/screenshoot3.png)
 
 ---
 
